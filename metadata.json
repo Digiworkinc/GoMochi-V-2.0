@@ -1,0 +1,7 @@
+{
+  "name": "Mochi - Teman Bicara",
+  "description": "Teman AI lucu interaktif yang menemani Anda dalam mode standby dengan percakapan suara real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
